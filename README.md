@@ -1,18 +1,13 @@
 <div align="center">
 
-<p align="center">
-  <img src="https://images.weserv.nl/?url=raw.githubusercontent.com/narashafin/narashafin/main/assets/foto-kiri.jpg&w=240&h=240&fit=cover&mask=circle" width="110" align="middle" alt="Foto kiri" />
-  <img src="assets/header.svg" width="600" align="middle" alt="Dhinara Shaffina Turham" />
-  <img src="https://images.weserv.nl/?url=raw.githubusercontent.com/narashafin/narashafin/main/assets/foto-kanan.jpg&w=240&h=240&fit=cover&mask=circle" width="110" align="middle" alt="Foto kanan" />
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=narashafin&style=for-the-badge&color=8C6D46&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="assets/header.svg" width="720" alt="Dhinara Shaffina Turham" />
 
 <br/><br/>
 
-<a href="https://portofolio-dhinara.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-8C6D46?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/dhinara-shaffina-turham"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:shaffinadhinara@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://portofolio-dhinara.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-6AB0AF?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/dhinara-shaffina-turham"><img src="https://img.shields.io/badge/LINKEDIN-3F8F8E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:shaffinadhinara@gmail.com"><img src="https://img.shields.io/badge/GMAIL-E58C7C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="LINK_CV_KAMU"><img src="https://img.shields.io/badge/CV-2F6F6E?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a>
 
 </div>
 
