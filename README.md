@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/narashafin/narashafin/main/banner.svg" width="100%" alt="Dhinara Shaffina Turham">
+<img src="./assets/header.svg" width="100%" alt="Dhinara Shaffina Turham">
 
 <br/><br/>
 
