@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="720" alt="Dhinara Shaffina Turham" />
+<img src="banner.svg" width="100%" alt="Dhinara Shaffina Turham">
 
 <br/><br/>
 
