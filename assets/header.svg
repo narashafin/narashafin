@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="130" viewBox="0 0 600 130" role="img" aria-label="Dhinara Shaffina Turham - Informatics Student">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFCF6"/>
+      <stop offset="0.55" stop-color="#FDF3E7"/>
+      <stop offset="1" stop-color="#F9E1E5"/>
+    </linearGradient>
+    <radialGradient id="pinkGlow" cx="0.92" cy="0.1" r="0.55">
+      <stop offset="0" stop-color="#F6CBD4" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#F6CBD4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="creamGlow" cx="0.08" cy="0.95" r="0.45">
+      <stop offset="0" stop-color="#FBE6C8" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FBE6C8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect width="600" height="130" rx="26"/>
+    </clipPath>
+  </defs>
+  <rect width="600" height="130" rx="26" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <rect width="600" height="130" fill="url(#pinkGlow)"/>
+    <rect width="600" height="130" fill="url(#creamGlow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="599" height="129" rx="25.5" fill="none" stroke="#F1DADC"/>
+  <text x="300" y="60" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#6B4F4F">Dhinara Shaffina Turham</text>
+  <line x1="270" y1="74" x2="330" y2="74" stroke="#E7C4CB" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="300" y="98" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#A27C84">Informatics Student | Software &amp; Data Enthusiast</text>
+</svg>

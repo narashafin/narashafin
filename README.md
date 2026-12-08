@@ -1,12 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Dhinara%20Shaffina&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Student%20%7C%20Fullstack%20Engineer%20Intern&descSize=16&descAlignY=58" alt="Dhinara Shaffina Turham" />
+<p align="center">
+  <img src="https://images.weserv.nl/?url=raw.githubusercontent.com/narashafin/narashafin/main/assets/foto-kiri.jpg&w=240&h=240&fit=cover&mask=circle" width="110" align="middle" alt="Foto kiri" />
+  <img src="assets/header.svg" width="600" align="middle" alt="Dhinara Shaffina Turham" />
+  <img src="https://images.weserv.nl/?url=raw.githubusercontent.com/narashafin/narashafin/main/assets/foto-kanan.jpg&w=240&h=240&fit=cover&mask=circle" width="110" align="middle" alt="Foto kanan" />
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=narashafin&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=narashafin&style=for-the-badge&color=8C6D46&label=PROFILE+VIEWS" alt="Profile views" />
 
 <br/><br/>
 
-<a href="https://portofolio-dhinara.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-2c5364?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+<a href="https://portofolio-dhinara.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-8C6D46?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/dhinara-shaffina-turham"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:shaffinadhinara@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -18,9 +22,10 @@
 const dhinara = {
   name: "Dhinara Shaffina Turham",
   university: "Universitas Singaperbangsa Karawang (UNSIKA)",
-  role: "Fullstack Engineer Intern @ PT Jiwalu Kreasi Studio",
+  major: "Informatics",
+  lastInternship: "Fullstack Engineer Intern",
   interests: ["Web Development", "Data", "Applied AI"],
-  lookingFor: "Software dev / system analysis / QA / data internship (Feb 2027)",
+  seeking: "Software development or data-related internship (open to related IT roles)",
 } as const;
 ```
 
@@ -34,7 +39,7 @@ const dhinara = {
 
 ## Tech Stack
 
-**Languages**<br/>
+**Languages & Databases**<br/>
 <img src="https://skillicons.dev/icons?i=js,ts,php,py,java,mysql,postgres" alt="Languages and databases" />
 
 **Frameworks**<br/>
