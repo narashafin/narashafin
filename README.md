@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Dhinara Shaffina Turham">
+<img src="https://raw.githubusercontent.com/narashafin/narashafin/main/banner.svg" width="100%" alt="Dhinara Shaffina Turham">
 
 <br/><br/>
 
 <a href="https://portofolio-dhinara.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-6AB0AF?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/dhinara-shaffina-turham"><img src="https://img.shields.io/badge/LINKEDIN-3F8F8E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:shaffinadhinara@gmail.com"><img src="https://img.shields.io/badge/GMAIL-E58C7C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="LINK_CV_KAMU"><img src="https://img.shields.io/badge/CV-2F6F6E?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a>
+<a href="https://drive.google.com/file/d/1p3wDzeELfbKt4ccWXcMADJr-oWovS_q-/view?usp=sharing"><img src="https://img.shields.io/badge/CV-2F6F6E?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a>
 
 </div>
 
