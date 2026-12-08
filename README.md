@@ -19,7 +19,7 @@ const dhinara = {
   university: "Universitas Singaperbangsa Karawang (UNSIKA)",
   major: "Informatics",
   lastInternship: "Fullstack Engineer Intern",
-  interests: ["Web Development", "Data", "Applied AI"],
+  interests: ["software development", "Data", "Applied AI"],
   seeking: "Software development or data-related internship (open to related IT roles)",
 } as const;
 ```
