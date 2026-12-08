@@ -1,28 +1,47 @@
-# Dhinara Shaffina Turham
+<div align="center">
 
-Informatics student at Universitas Singaperbangsa Karawang (UNSIKA) and Fullstack Engineer Intern at PT Jiwalu Kreasi Studio. I build web applications with Angular, NestJS, React, and Express.js, with a growing interest in data and applied AI.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Dhinara%20Shaffina&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Student%20%7C%20Fullstack%20Engineer%20Intern&descSize=16&descAlignY=58" alt="Dhinara Shaffina Turham" />
 
-I am looking for a software development, system analysis, QA, or data-related internship starting February 2027.
+<img src="https://komarev.com/ghpvc/?username=narashafin&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS" alt="Profile views" />
+
+<br/><br/>
+
+<a href="https://portofolio-dhinara.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-2c5364?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/dhinara-shaffina-turham"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:shaffinadhinara@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
+
+## About Me
+
+```js
+const dhinara = {
+  name: "Dhinara Shaffina Turham",
+  university: "Universitas Singaperbangsa Karawang (UNSIKA)",
+  role: "Fullstack Engineer Intern @ PT Jiwalu Kreasi Studio",
+  interests: ["Web Development", "Data", "Applied AI"],
+  lookingFor: "Software dev / system analysis / QA / data internship (Feb 2027)",
+} as const;
+```
 
 ## Selected Projects
 
-| Project | Description | Links |
-| --- | --- | --- |
-| NEURA | Web application for non-invasive student stress detection from questionnaire and real-time keystroke data, using an ANN and rule-based reasoning. | [Repository](https://github.com/narashafin/NEURA-app) |
-| NutriBy | MPASI (infant food) recommendation platform built as a team capstone. I worked as front-end developer and UI/UX designer. | [Repository](https://github.com/aryasatya2204/Capstone-Nutriby) / [Figma](https://www.figma.com/design/ELoN75pahJAr3HrqokUtgh/NutryBy?node-id=0-1&t=Kb5HBBfToLfUeFRh-1) |
-| LITERA | Library management system with book catalogue, borrowing records, admin management, search, and Excel report export. | [Repository](https://github.com/narashafin/LITERA-app) |
-| Aktiva | Desktop application for tracking student tasks, campus activities, and SKP points, built with Java Swing. | [Repository](https://github.com/narashafin/Aktiva-skppoints-and-task-manager) |
-| AIRA | UI/UX design of an eco-habit mobile app for the Silogy Expo 2025 national competition, with usability testing. | [Figma](https://www.figma.com/design/EQmECV8rL3FHzi8cXaEjYw/AIRA?node-id=0-1&t=S3lU3CHJUfylA7f7-1) |
+- **[NEURA](https://github.com/narashafin/NEURA-app)**: stress detection web app from questionnaire and keystroke data (ANN + rule-based reasoning)
+- **[NutriBy](https://github.com/aryasatya2204/Capstone-Nutriby)** ([Figma](https://www.figma.com/design/ELoN75pahJAr3HrqokUtgh/NutryBy?node-id=0-1&t=Kb5HBBfToLfUeFRh-1)): MPASI recommendation platform, capstone (front-end & UI/UX)
+- **[LITERA](https://github.com/narashafin/LITERA-app)**: library management system with Excel report export
+- **[Aktiva](https://github.com/narashafin/Aktiva-skppoints-and-task-manager)**: desktop app for student tasks and SKP points (Java Swing)
+- **[AIRA](https://www.figma.com/design/EQmECV8rL3FHzi8cXaEjYw/AIRA?node-id=0-1&t=S3lU3CHJUfylA7f7-1)**: eco-habit mobile app UI/UX for Silogy Expo 2025
 
 ## Tech Stack
 
-| Area | Tools |
-| --- | --- |
-| Languages | JavaScript, TypeScript, PHP, Python, Java, SQL |
-| Frontend | Angular, React, Tailwind CSS |
-| Backend | NestJS, Node.js, Express.js |
-| Databases | MySQL, PostgreSQL |
-| Tools | Git, GitHub, Nx, Postman, Figma, Kreya |
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=js,ts,php,py,java,mysql,postgres" alt="Languages and databases" />
+
+**Frameworks**<br/>
+<img src="https://skillicons.dev/icons?i=angular,react,tailwind,nestjs,nodejs,express" alt="Frameworks" />
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,figma" alt="Tools" />
 
 ## Activity
 
@@ -31,9 +50,3 @@ I am looking for a software development, system analysis, QA, or data-related in
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/narashafin/narashafin/output/github-snake.svg" />
   <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/narashafin/narashafin/output/github-snake.svg" />
 </picture>
-
-## Contact
-
-- Portfolio: [portofolio-dhinara.netlify.app](https://portofolio-dhinara.netlify.app/)
-- LinkedIn: [dhinara-shaffina-turham](https://www.linkedin.com/in/dhinara-shaffina-turham)
-- Email: shaffinadhinara@gmail.com
